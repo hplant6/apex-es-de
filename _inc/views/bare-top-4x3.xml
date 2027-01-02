@@ -1,0 +1,578 @@
+<theme>
+    <view name="system">
+        <image name="ground">
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <path>./../images/white.png</path>
+            <color>${bg}</color>
+            <zIndex>0</zIndex>
+        </image>
+        <carousel name="names">
+            <type>vertical</type>
+            <pos>0.04444 ${rollY}</pos>
+            <size>0.47639 ${rollH}</size>
+            <maxItemCount>${rollN}</maxItemCount>
+            <itemSize>0.47639 0.05741</itemSize>
+            <itemScale>1</itemScale>
+            <itemHorizontalAlignment>left</itemHorizontalAlignment>
+            <verticalOffset>${rollMid}</verticalOffset>
+            <selectedItemMargins>${rollOver} ${rollUnder}</selectedItemMargins>
+            <color>00000000</color>
+            <text>${name}</text>
+            <staticImage>./../names/${face}/list/${pic}.webp</staticImage>
+            <imageColor>${dim}</imageColor>
+            <imageSelectedColor>00000000</imageSelectedColor>
+            <imageFit>contain</imageFit>
+            <imageInterpolation>linear</imageInterpolation>
+            <textColor>${dim}</textColor>
+            <textSelectedColor>00000000</textSelectedColor>
+            <unfocusedItemOpacity>1</unfocusedItemOpacity>
+            <fontPath>./../fonts/${type}.ttf</fontPath>
+            <fontSize>${type46}</fontSize>
+            <letterCase>${case}</letterCase>
+            <lineSpacing>${rowLead}</lineSpacing>
+            <fastScrolling>true</fastScrolling>
+            <zIndex>40</zIndex>
+        </carousel>
+        <image name="plate">
+            <pos>0.04028 ${plateY}</pos>
+            <size>0.42500 ${plateH}</size>
+            <path>./../images/white.png</path>
+            <color>${bg}</color>
+            <zIndex>42</zIndex>
+        </image>
+        <image name="bigName">
+            <pos>0.04444 0.46296</pos>
+            <origin>0 0.5</origin>
+            <maxSize>${sysNameW4x3} ${sysNameH}</maxSize>
+            <path>./../names/${face}/${pic}.webp</path>
+            <color>${ink}</color>
+            <interpolation>linear</interpolation>
+            <zIndex>45</zIndex>
+        </image>
+        <text name="facts">
+            <pos>0.04444 ${factsY}</pos>
+            <origin>0 0.5</origin>
+            <size>0 0</size>
+            <text>${facts}</text>
+            <fontPath>./../fonts/${smallType}.ttf</fontPath>
+            <fontSize>0.02222</fontSize>
+            <color>${fg}</color>
+            <zIndex>45</zIndex>
+        </text>
+        <text name="count">
+            <pos>${countX4x3} ${factsY}</pos>
+            <origin>0 0.5</origin>
+            <size>0 0</size>
+            <systemdata>gamecountGames</systemdata>
+            <fontPath>./../fonts/${smallType}.ttf</fontPath>
+            <fontSize>0.02222</fontSize>
+            <color>${soft}</color>
+            <letterCase>lowercase</letterCase>
+            <zIndex>45</zIndex>
+        </text>
+        <image name="modelStill">
+            <pos>${modX4x3} ${modY4x3}</pos>
+            <size>${modW4x3} ${modH4x3}</size>
+            <path>./../${turns}/${under}</path>
+            <zIndex>43</zIndex>
+            <interpolation>linear</interpolation>
+        </image>
+        <image name="stripes">
+            <pos>${modstTX4x3} 0</pos>
+            <size>${modstTW4x3} ${modstTH4x3}</size>
+            <path>./../images/${stripes}.png</path>
+            <interpolation>linear</interpolation>
+            <zIndex>1</zIndex>
+        </image>
+        <image name="dark">
+            <pos>${farX4x3} ${farY4x3}</pos>
+            <origin>0.5 0.5</origin>
+            <size>${farW4x3} ${farH4x3}</size>
+            <path>./../images/black.png</path>
+            <zIndex>19</zIndex>
+        </image>
+        <gameselector name="any">
+            <selection>random</selection>
+            <gameCount>1</gameCount>
+        </gameselector>
+        <video name="tvGame">
+            <pos>${farX4x3} ${farY4x3}</pos>
+            <origin>0.5 0.5</origin>
+            <cropSize>${farW4x3} ${farH4x3}</cropSize>
+            <cropPos>0.5 0</cropPos>
+            <gameselector>${pick}</gameselector>
+            <imageType>screenshot, titlescreen</imageType>
+            <interpolation>linear</interpolation>
+            <zIndex>20</zIndex>
+            <default>./../adverts/${advert}.mp4</default>
+            <delay>${tvOn}</delay>
+            <fadeInType>transparent</fadeInType>
+            <fadeInTime>0.5</fadeInTime>
+            <pillarboxes>false</pillarboxes>
+        </video>
+        <video name="model">
+            <pos>${modX4x3} ${modY4x3}</pos>
+            <size>${modW4x3} ${modH4x3}</size>
+            <path>./../${turns}/${spin}.mp4</path>
+            <audio>false</audio>
+            <iterationCount>1</iterationCount>
+            <onIterationsDone>nothing</onIterationsDone>
+            <fadeInType>transparent</fadeInType>
+            <fadeInTime>0</fadeInTime>
+            <interpolation>linear</interpolation>
+            <delay>0</delay>
+            <zIndex>44</zIndex>
+        </video>
+        <text name="shutter0">
+            <pos>${shX4x3} 0.19456</pos>
+            <size>${shW4x3} 0.15457</size>
+            <text>AAAAAA........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................</text>
+            <fontPath>./../fonts/shutter.ttf</fontPath>
+            <fontSize>0.15457</fontSize>
+            <letterCase>none</letterCase>
+            <lineSpacing>1</lineSpacing>
+            <color>${bg}</color>
+            <verticalAlignment>top</verticalAlignment>
+            <container>true</container>
+            <containerType>horizontal</containerType>
+            <containerScrollSpeed>2</containerScrollSpeed>
+            <containerStartDelay>0.4</containerStartDelay>
+            <containerScrollGap>0.1</containerScrollGap>
+            <zIndex>43.5</zIndex>
+        </text>
+        <text name="shutter1">
+            <pos>${shX4x3} 0.34728</pos>
+            <size>${shW4x3} 0.15457</size>
+            <text>AAAAAA........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................</text>
+            <fontPath>./../fonts/shutter.ttf</fontPath>
+            <fontSize>0.15457</fontSize>
+            <letterCase>none</letterCase>
+            <lineSpacing>1</lineSpacing>
+            <color>${bg}</color>
+            <verticalAlignment>top</verticalAlignment>
+            <container>true</container>
+            <containerType>horizontal</containerType>
+            <containerScrollSpeed>2</containerScrollSpeed>
+            <containerStartDelay>0.4</containerStartDelay>
+            <containerScrollGap>0.1</containerScrollGap>
+            <zIndex>43.5</zIndex>
+        </text>
+        <text name="shutter2">
+            <pos>${shX4x3} 0.50000</pos>
+            <size>${shW4x3} 0.15457</size>
+            <text>AAAAAA........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................</text>
+            <fontPath>./../fonts/shutter.ttf</fontPath>
+            <fontSize>0.15457</fontSize>
+            <letterCase>none</letterCase>
+            <lineSpacing>1</lineSpacing>
+            <color>${bg}</color>
+            <verticalAlignment>top</verticalAlignment>
+            <container>true</container>
+            <containerType>horizontal</containerType>
+            <containerScrollSpeed>2</containerScrollSpeed>
+            <containerStartDelay>0.4</containerStartDelay>
+            <containerScrollGap>0.1</containerScrollGap>
+            <zIndex>43.5</zIndex>
+        </text>
+        <text name="shutter3">
+            <pos>${shX4x3} 0.65272</pos>
+            <size>${shW4x3} 0.15457</size>
+            <text>AAAAAA........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................</text>
+            <fontPath>./../fonts/shutter.ttf</fontPath>
+            <fontSize>0.15457</fontSize>
+            <letterCase>none</letterCase>
+            <lineSpacing>1</lineSpacing>
+            <color>${bg}</color>
+            <verticalAlignment>top</verticalAlignment>
+            <container>true</container>
+            <containerType>horizontal</containerType>
+            <containerScrollSpeed>2</containerScrollSpeed>
+            <containerStartDelay>0.4</containerStartDelay>
+            <containerScrollGap>0.1</containerScrollGap>
+            <zIndex>43.5</zIndex>
+        </text>
+        <text name="shutter4">
+            <pos>${shX4x3} ${shY4x3}</pos>
+            <size>${shW4x3} 0.15457</size>
+            <text>AAAAAA........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................</text>
+            <fontPath>./../fonts/shutter.ttf</fontPath>
+            <fontSize>0.15457</fontSize>
+            <letterCase>none</letterCase>
+            <lineSpacing>1</lineSpacing>
+            <color>${bg}</color>
+            <verticalAlignment>top</verticalAlignment>
+            <container>true</container>
+            <containerType>horizontal</containerType>
+            <containerScrollSpeed>2</containerScrollSpeed>
+            <containerStartDelay>0.4</containerStartDelay>
+            <containerScrollGap>0.1</containerScrollGap>
+            <zIndex>43.5</zIndex>
+        </text>
+        <image name="foot445">
+            <pos>${modfdX4x3} ${modfdY4x3}</pos>
+            <size>1 ${modfdH4x3}</size>
+            <path>./../images/${fade}.png</path>
+            <interpolation>linear</interpolation>
+            <zIndex>44.5</zIndex>
+        </image>
+        <clock name="clock">
+            <pos>0.95556 0.05185</pos>
+            <origin>1 0.5</origin>
+            <fontPath>./../fonts/${smallType}.ttf</fontPath>
+            <fontSize>0.02593</fontSize>
+            <color>${fg}</color>
+            <format>%H:%M</format>
+            <scope>shared</scope>
+        </clock>
+        <systemstatus name="status">
+            <pos>0.88611 0.05185</pos>
+            <origin>1 0.5</origin>
+            <height>0.02593</height>
+            <textRelativeScale>1</textRelativeScale>
+            <color>${fg}</color>
+            <fontPath>./../fonts/${smallType}.ttf</fontPath>
+            <customIcon icon="icon_battery_low">./../images/battery-low.svg</customIcon>
+            <customIcon icon="icon_battery_medium">./../images/battery-medium.svg</customIcon>
+            <customIcon icon="icon_battery_high">./../images/battery-high.svg</customIcon>
+            <customIcon icon="icon_battery_full">./../images/battery-full.svg</customIcon>
+            <customIcon icon="icon_battery_charging">./../images/battery-charging.svg</customIcon>
+        </systemstatus>
+        <helpsystem name="help">
+            <pos>0.04444 0.95926</pos>
+            <origin>0 0.5</origin>
+            <textColor>${soft}</textColor>
+            <iconColor>${soft}</iconColor>
+            <fontPath>./../fonts/${smallType}.ttf</fontPath>
+            <fontSize>0.01852</fontSize>
+            <letterCase>capitalize</letterCase>
+            <entrySpacing>0.010</entrySpacing>
+            <entries>a,b,start</entries>
+            <scope>shared</scope>
+        </helpsystem>
+    </view>
+    <view name="gamelist">
+        <image name="ground">
+            <pos>0 0</pos>
+            <size>1 1</size>
+            <path>./../images/white.png</path>
+            <color>${bg}</color>
+            <zIndex>0</zIndex>
+        </image>
+        <text name="systemName">
+            <pos>0.04444 0.03889</pos>
+            <origin>0 0.5</origin>
+            <size>0 0</size>
+            <text>${name}</text>
+            <fontPath>./../fonts/${smallType}.ttf</fontPath>
+            <fontSize>0.02593</fontSize>
+            <color>${fg}</color>
+            <zIndex>45</zIndex>
+        </text>
+        <carousel name="names">
+            <type>vertical</type>
+            <pos>0.04444 ${rollYG}</pos>
+            <size>0.47639 ${rollHG}</size>
+            <maxItemCount>${rollNG}</maxItemCount>
+            <itemSize>0.47639 0.05741</itemSize>
+            <itemScale>1</itemScale>
+            <itemHorizontalAlignment>left</itemHorizontalAlignment>
+            <verticalOffset>${rollMidG}</verticalOffset>
+            <selectedItemMargins>${rollOver} ${rollUnderG}</selectedItemMargins>
+            <color>00000000</color>
+            <imageType>none</imageType>
+            <textColor>${dim}</textColor>
+            <textSelectedColor>00000000</textSelectedColor>
+            <unfocusedItemOpacity>1</unfocusedItemOpacity>
+            <fontPath>./../fonts/${type}.ttf</fontPath>
+            <fontSize>${type46}</fontSize>
+            <letterCase>${case}</letterCase>
+            <lineSpacing>${rowLead}</lineSpacing>
+            <systemNameSuffix>false</systemNameSuffix>
+            <fastScrolling>true</fastScrolling>
+            <zIndex>40</zIndex>
+        </carousel>
+        <image name="plate">
+            <pos>0.04028 ${plateY}</pos>
+            <size>0.42500 ${plateH}</size>
+            <path>./../images/white.png</path>
+            <color>${bg}</color>
+            <zIndex>42</zIndex>
+        </image>
+        <text name="bigName">
+            <pos>0.04444 0.46296</pos>
+            <origin>0 0.5</origin>
+            <size>0.47639 ${nameRoom}</size>
+            <metadata>name</metadata>
+            <systemNameSuffix>false</systemNameSuffix>
+            <fontPath>./../fonts/${nameType}.ttf</fontPath>
+            <fontSize>${name92}</fontSize>
+            <letterCase>${case}</letterCase>
+            <lineSpacing>${nameLead}</lineSpacing>
+            <verticalAlignment>center</verticalAlignment>
+            <color>${ink}</color>
+            <zIndex>45</zIndex>
+        </text>
+        <datetime name="year">
+            <pos>0.04444 ${factsY}</pos>
+            <origin>0 0.5</origin>
+            <size>0.04861 0.03148</size>
+            <metadata>releasedate</metadata>
+            <format>%Y</format>
+            <defaultValue>:space:</defaultValue>
+            <fontPath>./../fonts/${smallType}.ttf</fontPath>
+            <fontSize>0.02222</fontSize>
+            <color>${fg}</color>
+            <zIndex>45</zIndex>
+        </datetime>
+        <text name="genre">
+            <pos>0.09444 ${factsY}</pos>
+            <origin>0 0.5</origin>
+            <size>0.20008 0.02778</size>
+            <metadata>genre</metadata>
+            <defaultValue>:space:</defaultValue>
+            <visible>${single}</visible>
+            <fontPath>./../fonts/${smallType}.ttf</fontPath>
+            <fontSize>0.02222</fontSize>
+            <color>${fg}</color>
+            <zIndex>45</zIndex>
+        </text>
+        <text name="playtime">
+            <pos>0.30842 ${factsY}</pos>
+            <origin>0 0.5</origin>
+            <size>0.21242 0.02778</size>
+            <metadata>playtime</metadata>
+            <defaultValue>:space:</defaultValue>
+            <visible>${single}</visible>
+            <fontPath>./../fonts/${smallType}.ttf</fontPath>
+            <fontSize>0.02222</fontSize>
+            <color>${soft}</color>
+            <zIndex>45</zIndex>
+        </text>
+        <text name="genreMixed">
+            <pos>0.09444 ${factsY}</pos>
+            <size>0.13889 0.02778</size>
+            <metadata>genre</metadata>
+            <origin>0 0.5</origin>
+            <visible>${mixed}</visible>
+            <defaultValue>:space:</defaultValue>
+            <fontPath>./../fonts/${smallType}.ttf</fontPath>
+            <fontSize>0.02222</fontSize>
+            <color>${fg}</color>
+            <zIndex>45</zIndex>
+        </text>
+        <text name="playtimeMixed">
+            <pos>0.24306 ${factsY}</pos>
+            <size>0.10764 0.02778</size>
+            <metadata>playtime</metadata>
+            <origin>0 0.5</origin>
+            <visible>${mixed}</visible>
+            <defaultValue>:space:</defaultValue>
+            <fontPath>./../fonts/${smallType}.ttf</fontPath>
+            <fontSize>0.02222</fontSize>
+            <color>${soft}</color>
+            <zIndex>45</zIndex>
+        </text>
+        <text name="systemMixed">
+            <pos>0.35069 ${factsY}</pos>
+            <size>0.17014 0.02778</size>
+            <metadata>sourceSystemFullname</metadata>
+            <origin>0 0.5</origin>
+            <visible>${mixed}</visible>
+            <defaultValue>:space:</defaultValue>
+            <fontPath>./../fonts/${smallType}.ttf</fontPath>
+            <fontSize>0.02222</fontSize>
+            <color>${soft}</color>
+            <zIndex>45</zIndex>
+        </text>
+        <badges name="badges">
+            <pos>0.04444 ${badgesY}</pos>
+            <origin>0 0.5</origin>
+            <size>0.07222 0.02593</size>
+            <horizontalAlignment>left</horizontalAlignment>
+            <lines>1</lines>
+            <itemsPerLine>3</itemsPerLine>
+            <itemMargin>0.00694 0</itemMargin>
+            <slots>favorite, collection, folder</slots>
+            <badgeIconColor>${ink}</badgeIconColor>
+            <folderLinkIconColor>${bg}</folderLinkIconColor>
+            <folderLinkPos>0.5 0.68</folderLinkPos>
+            <folderLinkSize>0.5</folderLinkSize>
+            <customFolderLinkIcon>./../images/badge-folderlink.svg</customFolderLinkIcon>
+            <zIndex>60</zIndex>
+            <customBadgeIcon badge="folder">./../images/badge-folder.svg</customBadgeIcon>
+            <customBadgeIcon badge="favorite">./../images/badge-favorite.svg</customBadgeIcon>
+            <customBadgeIcon badge="collection">./../images/badge-collection.svg</customBadgeIcon>
+        </badges>
+        <gamelistinfo name="count">
+            <pos>0.95556 0.95926</pos>
+            <origin>1 0.5</origin>
+            <size>0.29167 0.03148</size>
+            <fontPath>./../fonts/BricolageCount.ttf</fontPath>
+            <fontSize>0.02222</fontSize>
+            <color>${soft}</color>
+            <horizontalAlignment>right</horizontalAlignment>
+            <zIndex>45</zIndex>
+        </gamelistinfo>
+        <image name="dark">
+            <pos>${farX4x3} ${farY4x3}</pos>
+            <origin>0.5 0.5</origin>
+            <size>${farW4x3} ${farH4x3}</size>
+            <path>./../images/black.png</path>
+            <zIndex>19</zIndex>
+        </image>
+        <image name="modelStill">
+            <pos>${modX4x3} ${modY4x3}</pos>
+            <size>${modW4x3} ${modH4x3}</size>
+            <path>./../${turns}/${under}</path>
+            <zIndex>43</zIndex>
+            <interpolation>linear</interpolation>
+        </image>
+        <image name="stripes">
+            <pos>${modstTX4x3} 0</pos>
+            <size>${modstTW4x3} ${modstTH4x3}</size>
+            <path>./../images/${stripes}.png</path>
+            <interpolation>linear</interpolation>
+            <zIndex>1</zIndex>
+        </image>
+        <video name="model">
+            <pos>${modX4x3} ${modY4x3}</pos>
+            <size>${modW4x3} ${modH4x3}</size>
+            <path>./../${turns}/${spin}.mp4</path>
+            <audio>false</audio>
+            <iterationCount>1</iterationCount>
+            <onIterationsDone>nothing</onIterationsDone>
+            <fadeInType>transparent</fadeInType>
+            <fadeInTime>0</fadeInTime>
+            <interpolation>linear</interpolation>
+            <delay>0</delay>
+            <zIndex>44</zIndex>
+        </video>
+        <text name="shutter0">
+            <pos>${shX4x3} 0.19456</pos>
+            <size>${shW4x3} 0.15457</size>
+            <text>AAAAAA........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................</text>
+            <fontPath>./../fonts/shutter.ttf</fontPath>
+            <fontSize>0.15457</fontSize>
+            <letterCase>none</letterCase>
+            <lineSpacing>1</lineSpacing>
+            <color>${bg}</color>
+            <verticalAlignment>top</verticalAlignment>
+            <container>true</container>
+            <containerType>horizontal</containerType>
+            <containerScrollSpeed>2</containerScrollSpeed>
+            <containerStartDelay>0.4</containerStartDelay>
+            <containerScrollGap>0.1</containerScrollGap>
+            <zIndex>43.5</zIndex>
+        </text>
+        <text name="shutter1">
+            <pos>${shX4x3} 0.34728</pos>
+            <size>${shW4x3} 0.15457</size>
+            <text>AAAAAA........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................</text>
+            <fontPath>./../fonts/shutter.ttf</fontPath>
+            <fontSize>0.15457</fontSize>
+            <letterCase>none</letterCase>
+            <lineSpacing>1</lineSpacing>
+            <color>${bg}</color>
+            <verticalAlignment>top</verticalAlignment>
+            <container>true</container>
+            <containerType>horizontal</containerType>
+            <containerScrollSpeed>2</containerScrollSpeed>
+            <containerStartDelay>0.4</containerStartDelay>
+            <containerScrollGap>0.1</containerScrollGap>
+            <zIndex>43.5</zIndex>
+        </text>
+        <text name="shutter2">
+            <pos>${shX4x3} 0.50000</pos>
+            <size>${shW4x3} 0.15457</size>
+            <text>AAAAAA........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................</text>
+            <fontPath>./../fonts/shutter.ttf</fontPath>
+            <fontSize>0.15457</fontSize>
+            <letterCase>none</letterCase>
+            <lineSpacing>1</lineSpacing>
+            <color>${bg}</color>
+            <verticalAlignment>top</verticalAlignment>
+            <container>true</container>
+            <containerType>horizontal</containerType>
+            <containerScrollSpeed>2</containerScrollSpeed>
+            <containerStartDelay>0.4</containerStartDelay>
+            <containerScrollGap>0.1</containerScrollGap>
+            <zIndex>43.5</zIndex>
+        </text>
+        <text name="shutter3">
+            <pos>${shX4x3} 0.65272</pos>
+            <size>${shW4x3} 0.15457</size>
+            <text>AAAAAA........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................</text>
+            <fontPath>./../fonts/shutter.ttf</fontPath>
+            <fontSize>0.15457</fontSize>
+            <letterCase>none</letterCase>
+            <lineSpacing>1</lineSpacing>
+            <color>${bg}</color>
+            <verticalAlignment>top</verticalAlignment>
+            <container>true</container>
+            <containerType>horizontal</containerType>
+            <containerScrollSpeed>2</containerScrollSpeed>
+            <containerStartDelay>0.4</containerStartDelay>
+            <containerScrollGap>0.1</containerScrollGap>
+            <zIndex>43.5</zIndex>
+        </text>
+        <text name="shutter4">
+            <pos>${shX4x3} ${shY4x3}</pos>
+            <size>${shW4x3} 0.15457</size>
+            <text>AAAAAA........................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................</text>
+            <fontPath>./../fonts/shutter.ttf</fontPath>
+            <fontSize>0.15457</fontSize>
+            <letterCase>none</letterCase>
+            <lineSpacing>1</lineSpacing>
+            <color>${bg}</color>
+            <verticalAlignment>top</verticalAlignment>
+            <container>true</container>
+            <containerType>horizontal</containerType>
+            <containerScrollSpeed>2</containerScrollSpeed>
+            <containerStartDelay>0.4</containerStartDelay>
+            <containerScrollGap>0.1</containerScrollGap>
+            <zIndex>43.5</zIndex>
+        </text>
+        <image name="foot445">
+            <pos>${modfdX4x3} ${modfdY4x3}</pos>
+            <size>1 ${modfdH4x3}</size>
+            <path>./../images/${fade}.png</path>
+            <interpolation>linear</interpolation>
+            <zIndex>44.5</zIndex>
+        </image>
+        <clock name="clock">
+            <pos>0.95556 0.05185</pos>
+            <origin>1 0.5</origin>
+            <fontPath>./../fonts/${smallType}.ttf</fontPath>
+            <fontSize>0.02593</fontSize>
+            <color>${fg}</color>
+            <format>%H:%M</format>
+            <scope>shared</scope>
+        </clock>
+        <systemstatus name="status">
+            <pos>0.88611 0.05185</pos>
+            <origin>1 0.5</origin>
+            <height>0.02593</height>
+            <textRelativeScale>1</textRelativeScale>
+            <color>${fg}</color>
+            <fontPath>./../fonts/${smallType}.ttf</fontPath>
+            <customIcon icon="icon_battery_low">./../images/battery-low.svg</customIcon>
+            <customIcon icon="icon_battery_medium">./../images/battery-medium.svg</customIcon>
+            <customIcon icon="icon_battery_high">./../images/battery-high.svg</customIcon>
+            <customIcon icon="icon_battery_full">./../images/battery-full.svg</customIcon>
+            <customIcon icon="icon_battery_charging">./../images/battery-charging.svg</customIcon>
+        </systemstatus>
+        <helpsystem name="help">
+            <pos>0.04444 0.95926</pos>
+            <origin>0 0.5</origin>
+            <textColor>${soft}</textColor>
+            <iconColor>${soft}</iconColor>
+            <fontPath>./../fonts/${smallType}.ttf</fontPath>
+            <fontSize>0.01852</fontSize>
+            <letterCase>capitalize</letterCase>
+            <entrySpacing>0.010</entrySpacing>
+            <entries>a,b,start</entries>
+            <scope>shared</scope>
+        </helpsystem>
+    </view>
+</theme>

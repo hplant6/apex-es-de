@@ -1,0 +1,518 @@
+<themeCapabilities>
+    <themeName>Apex</themeName>
+    <aspectRatio>16:9</aspectRatio>
+    <aspectRatio>16:10</aspectRatio>
+    <aspectRatio>21:9</aspectRatio>
+    <aspectRatio>4:3</aspectRatio>
+    <aspectRatio>1:1</aspectRatio>
+    <fontSize>medium</fontSize>
+    <fontSize>small</fontSize>
+    <language>en_US</language>
+    <language>ja_JP</language>
+    <language>ru_RU</language>
+    <language>ko_KR</language>
+    <language>zh_CN</language>
+    <language>zh_TW</language>
+    <language>es_ES</language>
+    <language>fr_FR</language>
+    <language>de_DE</language>
+    <language>it_IT</language>
+    <language>pt_BR</language>
+    <language>pt_PT</language>
+    <language>nl_NL</language>
+    <language>sv_SE</language>
+    <language>pl_PL</language>
+    <language>ro_RO</language>
+    <language>ca_ES</language>
+    <language>hr_HR</language>
+    <language>bs_BA</language>
+    <language>sr_RS</language>
+    <colorScheme name="system">
+        <label language="en_US">Black</label>
+        <label language="ja_JP">黒</label>
+        <label language="ru_RU">Чёрный</label>
+        <label language="ko_KR">검정</label>
+        <label language="zh_CN">黑色</label>
+        <label language="zh_TW">黑色</label>
+        <label language="es_ES">Negro</label>
+        <label language="fr_FR">Noir</label>
+        <label language="de_DE">Schwarz</label>
+        <label language="it_IT">Nero</label>
+        <label language="pt_BR">Preto</label>
+        <label language="pt_PT">Preto</label>
+        <label language="nl_NL">Zwart</label>
+        <label language="sv_SE">Svart</label>
+        <label language="pl_PL">Czarny</label>
+        <label language="ro_RO">Negru</label>
+        <label language="ca_ES">Negre</label>
+        <label language="hr_HR">Crna</label>
+        <label language="bs_BA">Crna</label>
+        <label language="sr_RS">Crna</label>
+    </colorScheme>
+    <colorScheme name="white">
+        <label language="en_US">Black and White</label>
+        <label language="ja_JP">白黒</label>
+        <label language="ru_RU">Чёрно-белый</label>
+        <label language="ko_KR">흑백</label>
+        <label language="zh_CN">黑白</label>
+        <label language="zh_TW">黑白</label>
+        <label language="es_ES">Blanco y negro</label>
+        <label language="fr_FR">Noir et blanc</label>
+        <label language="de_DE">Schwarz-Weiß</label>
+        <label language="it_IT">Bianco e nero</label>
+        <label language="pt_BR">Preto e branco</label>
+        <label language="pt_PT">Preto e branco</label>
+        <label language="nl_NL">Zwart-wit</label>
+        <label language="sv_SE">Svartvit</label>
+        <label language="pl_PL">Czarno-biały</label>
+        <label language="ro_RO">Alb-negru</label>
+        <label language="ca_ES">Blanc i negre</label>
+        <label language="hr_HR">Crno-bijela</label>
+        <label language="bs_BA">Crno-bijela</label>
+        <label language="sr_RS">Crno-bela</label>
+    </colorScheme>
+    <colorScheme name="pulp">
+        <label language="en_US">Red</label>
+        <label language="ja_JP">赤</label>
+        <label language="ru_RU">Красный</label>
+        <label language="ko_KR">빨강</label>
+        <label language="zh_CN">红色</label>
+        <label language="zh_TW">紅色</label>
+        <label language="es_ES">Rojo</label>
+        <label language="fr_FR">Rouge</label>
+        <label language="de_DE">Rot</label>
+        <label language="it_IT">Rosso</label>
+        <label language="pt_BR">Vermelho</label>
+        <label language="pt_PT">Vermelho</label>
+        <label language="nl_NL">Rood</label>
+        <label language="sv_SE">Röd</label>
+        <label language="pl_PL">Czerwony</label>
+        <label language="ro_RO">Roșu</label>
+        <label language="ca_ES">Vermell</label>
+        <label language="hr_HR">Crvena</label>
+        <label language="bs_BA">Crvena</label>
+        <label language="sr_RS">Crvena</label>
+    </colorScheme>
+    <colorScheme name="shag">
+        <label language="en_US">Brown</label>
+        <label language="ja_JP">茶</label>
+        <label language="ru_RU">Коричневый</label>
+        <label language="ko_KR">갈색</label>
+        <label language="zh_CN">棕色</label>
+        <label language="zh_TW">棕色</label>
+        <label language="es_ES">Marrón</label>
+        <label language="fr_FR">Marron</label>
+        <label language="de_DE">Braun</label>
+        <label language="it_IT">Marrone</label>
+        <label language="pt_BR">Marrom</label>
+        <label language="pt_PT">Castanho</label>
+        <label language="nl_NL">Bruin</label>
+        <label language="sv_SE">Brun</label>
+        <label language="pl_PL">Brązowy</label>
+        <label language="ro_RO">Maro</label>
+        <label language="ca_ES">Marró</label>
+        <label language="hr_HR">Smeđa</label>
+        <label language="bs_BA">Smeđa</label>
+        <label language="sr_RS">Braon</label>
+    </colorScheme>
+    <colorScheme name="putty">
+        <label language="en_US">Beige</label>
+        <label language="ja_JP">ベージュ</label>
+        <label language="ru_RU">Бежевый</label>
+        <label language="ko_KR">베이지</label>
+        <label language="zh_CN">米色</label>
+        <label language="zh_TW">米色</label>
+        <label language="es_ES">Beige</label>
+        <label language="fr_FR">Beige</label>
+        <label language="de_DE">Beige</label>
+        <label language="it_IT">Beige</label>
+        <label language="pt_BR">Bege</label>
+        <label language="pt_PT">Bege</label>
+        <label language="nl_NL">Beige</label>
+        <label language="sv_SE">Beige</label>
+        <label language="pl_PL">Beżowy</label>
+        <label language="ro_RO">Bej</label>
+        <label language="ca_ES">Beix</label>
+        <label language="hr_HR">Bež</label>
+        <label language="bs_BA">Bež</label>
+        <label language="sr_RS">Bež</label>
+    </colorScheme>
+    <colorScheme name="midnight">
+        <label language="en_US">Blue</label>
+        <label language="ja_JP">青</label>
+        <label language="ru_RU">Синий</label>
+        <label language="ko_KR">파랑</label>
+        <label language="zh_CN">蓝色</label>
+        <label language="zh_TW">藍色</label>
+        <label language="es_ES">Azul</label>
+        <label language="fr_FR">Bleu</label>
+        <label language="de_DE">Blau</label>
+        <label language="it_IT">Blu</label>
+        <label language="pt_BR">Azul</label>
+        <label language="pt_PT">Azul</label>
+        <label language="nl_NL">Blauw</label>
+        <label language="sv_SE">Blå</label>
+        <label language="pl_PL">Niebieski</label>
+        <label language="ro_RO">Albastru</label>
+        <label language="ca_ES">Blau</label>
+        <label language="hr_HR">Plava</label>
+        <label language="bs_BA">Plava</label>
+        <label language="sr_RS">Plava</label>
+    </colorScheme>
+    <colorScheme name="orange">
+        <label language="en_US">Orange</label>
+        <label language="ja_JP">オレンジ</label>
+        <label language="ru_RU">Оранжевый</label>
+        <label language="ko_KR">주황</label>
+        <label language="zh_CN">橙色</label>
+        <label language="zh_TW">橙色</label>
+        <label language="es_ES">Naranja</label>
+        <label language="fr_FR">Orange</label>
+        <label language="de_DE">Orange</label>
+        <label language="it_IT">Arancione</label>
+        <label language="pt_BR">Laranja</label>
+        <label language="pt_PT">Laranja</label>
+        <label language="nl_NL">Oranje</label>
+        <label language="sv_SE">Orange</label>
+        <label language="pl_PL">Pomarańczowy</label>
+        <label language="ro_RO">Portocaliu</label>
+        <label language="ca_ES">Taronja</label>
+        <label language="hr_HR">Narančasta</label>
+        <label language="bs_BA">Narandžasta</label>
+        <label language="sr_RS">Narandžasta</label>
+    </colorScheme>
+    <colorScheme name="aureon">
+        <label language="en_US">Black Aureon</label>
+        <label language="ja_JP">黒 Aureon</label>
+        <label language="ru_RU">Чёрный Aureon</label>
+        <label language="ko_KR">검정 Aureon</label>
+        <label language="zh_CN">黑色 Aureon</label>
+        <label language="zh_TW">黑色 Aureon</label>
+        <label language="es_ES">Negro Aureon</label>
+        <label language="fr_FR">Noir Aureon</label>
+        <label language="de_DE">Schwarz Aureon</label>
+        <label language="it_IT">Nero Aureon</label>
+        <label language="pt_BR">Preto Aureon</label>
+        <label language="pt_PT">Preto Aureon</label>
+        <label language="nl_NL">Zwart Aureon</label>
+        <label language="sv_SE">Svart Aureon</label>
+        <label language="pl_PL">Czarny Aureon</label>
+        <label language="ro_RO">Negru Aureon</label>
+        <label language="ca_ES">Negre Aureon</label>
+        <label language="hr_HR">Crna Aureon</label>
+        <label language="bs_BA">Crna Aureon</label>
+        <label language="sr_RS">Crna Aureon</label>
+    </colorScheme>
+    <colorScheme name="poizem">
+        <label language="en_US">Black Poizem</label>
+        <label language="ja_JP">黒 Poizem</label>
+        <label language="ru_RU">Чёрный Poizem</label>
+        <label language="ko_KR">검정 Poizem</label>
+        <label language="zh_CN">黑色 Poizem</label>
+        <label language="zh_TW">黑色 Poizem</label>
+        <label language="es_ES">Negro Poizem</label>
+        <label language="fr_FR">Noir Poizem</label>
+        <label language="de_DE">Schwarz Poizem</label>
+        <label language="it_IT">Nero Poizem</label>
+        <label language="pt_BR">Preto Poizem</label>
+        <label language="pt_PT">Preto Poizem</label>
+        <label language="nl_NL">Zwart Poizem</label>
+        <label language="sv_SE">Svart Poizem</label>
+        <label language="pl_PL">Czarny Poizem</label>
+        <label language="ro_RO">Negru Poizem</label>
+        <label language="ca_ES">Negre Poizem</label>
+        <label language="hr_HR">Crna Poizem</label>
+        <label language="bs_BA">Crna Poizem</label>
+        <label language="sr_RS">Crna Poizem</label>
+    </colorScheme>
+    <colorScheme name="casserole">
+        <label language="en_US">Black Casserole</label>
+        <label language="ja_JP">黒 Casserole</label>
+        <label language="ru_RU">Чёрный Casserole</label>
+        <label language="ko_KR">검정 Casserole</label>
+        <label language="zh_CN">黑色 Casserole</label>
+        <label language="zh_TW">黑色 Casserole</label>
+        <label language="es_ES">Negro Casserole</label>
+        <label language="fr_FR">Noir Casserole</label>
+        <label language="de_DE">Schwarz Casserole</label>
+        <label language="it_IT">Nero Casserole</label>
+        <label language="pt_BR">Preto Casserole</label>
+        <label language="pt_PT">Preto Casserole</label>
+        <label language="nl_NL">Zwart Casserole</label>
+        <label language="sv_SE">Svart Casserole</label>
+        <label language="pl_PL">Czarny Casserole</label>
+        <label language="ro_RO">Negru Casserole</label>
+        <label language="ca_ES">Negre Casserole</label>
+        <label language="hr_HR">Crna Casserole</label>
+        <label language="bs_BA">Crna Casserole</label>
+        <label language="sr_RS">Crna Casserole</label>
+    </colorScheme>
+    <variant name="names">
+        <label language="en_US">List</label>
+        <label language="ja_JP">リスト</label>
+        <label language="ru_RU">Список</label>
+        <label language="ko_KR">목록</label>
+        <label language="zh_CN">列表</label>
+        <label language="zh_TW">清單</label>
+        <label language="es_ES">Lista</label>
+        <label language="fr_FR">Liste</label>
+        <label language="de_DE">Liste</label>
+        <label language="it_IT">Lista</label>
+        <label language="pt_BR">Lista</label>
+        <label language="pt_PT">Lista</label>
+        <label language="nl_NL">Lijst</label>
+        <label language="sv_SE">Lista</label>
+        <label language="pl_PL">Lista</label>
+        <label language="ro_RO">Listă</label>
+        <label language="ca_ES">Llista</label>
+        <label language="hr_HR">Popis</label>
+        <label language="bs_BA">Lista</label>
+        <label language="sr_RS">Lista</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="covers">
+        <label language="en_US">Grid covers</label>
+        <label language="ja_JP">グリッド（カバー）</label>
+        <label language="ru_RU">Сетка: обложки</label>
+        <label language="ko_KR">그리드: 표지</label>
+        <label language="zh_CN">网格：封面</label>
+        <label language="zh_TW">網格：封面</label>
+        <label language="es_ES">Cuadrícula: carátulas</label>
+        <label language="fr_FR">Grille : jaquettes</label>
+        <label language="de_DE">Raster: Cover</label>
+        <label language="it_IT">Griglia: copertine</label>
+        <label language="pt_BR">Grade: capas</label>
+        <label language="pt_PT">Grelha: capas</label>
+        <label language="nl_NL">Raster: covers</label>
+        <label language="sv_SE">Rutnät: omslag</label>
+        <label language="pl_PL">Siatka: okładki</label>
+        <label language="ro_RO">Grilă: coperte</label>
+        <label language="ca_ES">Quadrícula: caràtules</label>
+        <label language="hr_HR">Mreža: omoti</label>
+        <label language="bs_BA">Mreža: omoti</label>
+        <label language="sr_RS">Mreža: omoti</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="boxes">
+        <label language="en_US">Grid 3D box</label>
+        <label language="ja_JP">グリッド（3Dボックス）</label>
+        <label language="ru_RU">Сетка: 3D-коробки</label>
+        <label language="ko_KR">그리드: 3D 박스</label>
+        <label language="zh_CN">网格：3D盒装</label>
+        <label language="zh_TW">網格：3D盒裝</label>
+        <label language="es_ES">Cuadrícula: cajas 3D</label>
+        <label language="fr_FR">Grille : boîtes 3D</label>
+        <label language="de_DE">Raster: 3D-Boxen</label>
+        <label language="it_IT">Griglia: scatole 3D</label>
+        <label language="pt_BR">Grade: caixas 3D</label>
+        <label language="pt_PT">Grelha: caixas 3D</label>
+        <label language="nl_NL">Raster: 3D-dozen</label>
+        <label language="sv_SE">Rutnät: 3D-askar</label>
+        <label language="pl_PL">Siatka: pudełka 3D</label>
+        <label language="ro_RO">Grilă: cutii 3D</label>
+        <label language="ca_ES">Quadrícula: caixes 3D</label>
+        <label language="hr_HR">Mreža: 3D kutije</label>
+        <label language="bs_BA">Mreža: 3D kutije</label>
+        <label language="sr_RS">Mreža: 3D kutije</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="car-covers">
+        <label language="en_US">Carousel covers</label>
+        <label language="ja_JP">カルーセル（カバー）</label>
+        <label language="ru_RU">Карусель: обложки</label>
+        <label language="ko_KR">캐러셀: 표지</label>
+        <label language="zh_CN">轮播：封面</label>
+        <label language="zh_TW">輪播：封面</label>
+        <label language="es_ES">Carrusel: carátulas</label>
+        <label language="fr_FR">Carrousel : jaquettes</label>
+        <label language="de_DE">Karussell: Cover</label>
+        <label language="it_IT">Carosello: copertine</label>
+        <label language="pt_BR">Carrossel: capas</label>
+        <label language="pt_PT">Carrossel: capas</label>
+        <label language="nl_NL">Carrousel: covers</label>
+        <label language="sv_SE">Karusell: omslag</label>
+        <label language="pl_PL">Karuzela: okładki</label>
+        <label language="ro_RO">Carusel: coperte</label>
+        <label language="ca_ES">Carrusel: caràtules</label>
+        <label language="hr_HR">Vrtuljak: omoti</label>
+        <label language="bs_BA">Vrtuljak: omoti</label>
+        <label language="sr_RS">Karusel: omoti</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="car-boxes">
+        <label language="en_US">Carousel 3D box</label>
+        <label language="ja_JP">カルーセル（3Dボックス）</label>
+        <label language="ru_RU">Карусель: 3D-коробки</label>
+        <label language="ko_KR">캐러셀: 3D 박스</label>
+        <label language="zh_CN">轮播：3D盒装</label>
+        <label language="zh_TW">輪播：3D盒裝</label>
+        <label language="es_ES">Carrusel: cajas 3D</label>
+        <label language="fr_FR">Carrousel : boîtes 3D</label>
+        <label language="de_DE">Karussell: 3D-Boxen</label>
+        <label language="it_IT">Carosello: scatole 3D</label>
+        <label language="pt_BR">Carrossel: caixas 3D</label>
+        <label language="pt_PT">Carrossel: caixas 3D</label>
+        <label language="nl_NL">Carrousel: 3D-dozen</label>
+        <label language="sv_SE">Karusell: 3D-askar</label>
+        <label language="pl_PL">Karuzela: pudełka 3D</label>
+        <label language="ro_RO">Carusel: cutii 3D</label>
+        <label language="ca_ES">Carrusel: caixes 3D</label>
+        <label language="hr_HR">Vrtuljak: 3D kutije</label>
+        <label language="bs_BA">Vrtuljak: 3D kutije</label>
+        <label language="sr_RS">Karusel: 3D kutije</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="names-stills">
+        <label language="en_US">List, no video</label>
+        <label language="ja_JP">リスト（動画なし）</label>
+        <label language="ru_RU">Список, без видео</label>
+        <label language="ko_KR">목록, 동영상 없음</label>
+        <label language="zh_CN">列表，无视频</label>
+        <label language="zh_TW">清單，無影片</label>
+        <label language="es_ES">Lista, sin vídeo</label>
+        <label language="fr_FR">Liste, sans vidéo</label>
+        <label language="de_DE">Liste, ohne Video</label>
+        <label language="it_IT">Lista, senza video</label>
+        <label language="pt_BR">Lista, sem vídeo</label>
+        <label language="pt_PT">Lista, sem vídeo</label>
+        <label language="nl_NL">Lijst, zonder video</label>
+        <label language="sv_SE">Lista, utan video</label>
+        <label language="pl_PL">Lista, bez wideo</label>
+        <label language="ro_RO">Listă, fără video</label>
+        <label language="ca_ES">Llista, sense vídeo</label>
+        <label language="hr_HR">Popis, bez videa</label>
+        <label language="bs_BA">Lista, bez videa</label>
+        <label language="sr_RS">Lista, bez videa</label>
+        <selectable>true</selectable>
+        <override>
+            <trigger>noMedia</trigger>
+            <mediaType>video, screenshot, titlescreen, cover</mediaType>
+            <useVariant>bare</useVariant>
+        </override>
+    </variant>
+    <variant name="covers-stills">
+        <label language="en_US">Grid covers, no video</label>
+        <label language="ja_JP">グリッド（カバー、動画なし）</label>
+        <label language="ru_RU">Сетка: обложки, без видео</label>
+        <label language="ko_KR">그리드: 표지, 동영상 없음</label>
+        <label language="zh_CN">网格：封面，无视频</label>
+        <label language="zh_TW">網格：封面，無影片</label>
+        <label language="es_ES">Cuadrícula: carátulas, sin vídeo</label>
+        <label language="fr_FR">Grille : jaquettes, sans vidéo</label>
+        <label language="de_DE">Raster: Cover, ohne Video</label>
+        <label language="it_IT">Griglia: copertine, senza video</label>
+        <label language="pt_BR">Grade: capas, sem vídeo</label>
+        <label language="pt_PT">Grelha: capas, sem vídeo</label>
+        <label language="nl_NL">Raster: covers, zonder video</label>
+        <label language="sv_SE">Rutnät: omslag, utan video</label>
+        <label language="pl_PL">Siatka: okładki, bez wideo</label>
+        <label language="ro_RO">Grilă: coperte, fără video</label>
+        <label language="ca_ES">Quadrícula: caràtules, sense vídeo</label>
+        <label language="hr_HR">Mreža: omoti, bez videa</label>
+        <label language="bs_BA">Mreža: omoti, bez videa</label>
+        <label language="sr_RS">Mreža: omoti, bez videa</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="boxes-stills">
+        <label language="en_US">Grid 3D box, no video</label>
+        <label language="ja_JP">グリッド（3Dボックス、動画なし）</label>
+        <label language="ru_RU">Сетка: 3D-коробки, без видео</label>
+        <label language="ko_KR">그리드: 3D 박스, 동영상 없음</label>
+        <label language="zh_CN">网格：3D盒装，无视频</label>
+        <label language="zh_TW">網格：3D盒裝，無影片</label>
+        <label language="es_ES">Cuadrícula: cajas 3D, sin vídeo</label>
+        <label language="fr_FR">Grille : boîtes 3D, sans vidéo</label>
+        <label language="de_DE">Raster: 3D-Boxen, ohne Video</label>
+        <label language="it_IT">Griglia: scatole 3D, senza video</label>
+        <label language="pt_BR">Grade: caixas 3D, sem vídeo</label>
+        <label language="pt_PT">Grelha: caixas 3D, sem vídeo</label>
+        <label language="nl_NL">Raster: 3D-dozen, zonder video</label>
+        <label language="sv_SE">Rutnät: 3D-askar, utan video</label>
+        <label language="pl_PL">Siatka: pudełka 3D, bez wideo</label>
+        <label language="ro_RO">Grilă: cutii 3D, fără video</label>
+        <label language="ca_ES">Quadrícula: caixes 3D, sense vídeo</label>
+        <label language="hr_HR">Mreža: 3D kutije, bez videa</label>
+        <label language="bs_BA">Mreža: 3D kutije, bez videa</label>
+        <label language="sr_RS">Mreža: 3D kutije, bez videa</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="car-covers-stills">
+        <label language="en_US">Carousel covers, no video</label>
+        <label language="ja_JP">カルーセル（カバー、動画なし）</label>
+        <label language="ru_RU">Карусель: обложки, без видео</label>
+        <label language="ko_KR">캐러셀: 표지, 동영상 없음</label>
+        <label language="zh_CN">轮播：封面，无视频</label>
+        <label language="zh_TW">輪播：封面，無影片</label>
+        <label language="es_ES">Carrusel: carátulas, sin vídeo</label>
+        <label language="fr_FR">Carrousel : jaquettes, sans vidéo</label>
+        <label language="de_DE">Karussell: Cover, ohne Video</label>
+        <label language="it_IT">Carosello: copertine, senza video</label>
+        <label language="pt_BR">Carrossel: capas, sem vídeo</label>
+        <label language="pt_PT">Carrossel: capas, sem vídeo</label>
+        <label language="nl_NL">Carrousel: covers, zonder video</label>
+        <label language="sv_SE">Karusell: omslag, utan video</label>
+        <label language="pl_PL">Karuzela: okładki, bez wideo</label>
+        <label language="ro_RO">Carusel: coperte, fără video</label>
+        <label language="ca_ES">Carrusel: caràtules, sense vídeo</label>
+        <label language="hr_HR">Vrtuljak: omoti, bez videa</label>
+        <label language="bs_BA">Vrtuljak: omoti, bez videa</label>
+        <label language="sr_RS">Karusel: omoti, bez videa</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="car-boxes-stills">
+        <label language="en_US">Carousel 3D box, no video</label>
+        <label language="ja_JP">カルーセル（3Dボックス、動画なし）</label>
+        <label language="ru_RU">Карусель: 3D-коробки, без видео</label>
+        <label language="ko_KR">캐러셀: 3D 박스, 동영상 없음</label>
+        <label language="zh_CN">轮播：3D盒装，无视频</label>
+        <label language="zh_TW">輪播：3D盒裝，無影片</label>
+        <label language="es_ES">Carrusel: cajas 3D, sin vídeo</label>
+        <label language="fr_FR">Carrousel : boîtes 3D, sans vidéo</label>
+        <label language="de_DE">Karussell: 3D-Boxen, ohne Video</label>
+        <label language="it_IT">Carosello: scatole 3D, senza video</label>
+        <label language="pt_BR">Carrossel: caixas 3D, sem vídeo</label>
+        <label language="pt_PT">Carrossel: caixas 3D, sem vídeo</label>
+        <label language="nl_NL">Carrousel: 3D-dozen, zonder video</label>
+        <label language="sv_SE">Karusell: 3D-askar, utan video</label>
+        <label language="pl_PL">Karuzela: pudełka 3D, bez wideo</label>
+        <label language="ro_RO">Carusel: cutii 3D, fără video</label>
+        <label language="ca_ES">Carrusel: caixes 3D, sense vídeo</label>
+        <label language="hr_HR">Vrtuljak: 3D kutije, bez videa</label>
+        <label language="bs_BA">Vrtuljak: 3D kutije, bez videa</label>
+        <label language="sr_RS">Karusel: 3D kutije, bez videa</label>
+        <selectable>true</selectable>
+    </variant>
+    <variant name="bare">
+        <label language="en_US">List, names only</label>
+        <label language="ja_JP">リスト（名前のみ）</label>
+        <label language="ru_RU">Список, только названия</label>
+        <label language="ko_KR">목록, 이름만</label>
+        <label language="zh_CN">列表，仅名称</label>
+        <label language="zh_TW">清單，僅名稱</label>
+        <label language="es_ES">Lista, solo nombres</label>
+        <label language="fr_FR">Liste, noms seuls</label>
+        <label language="de_DE">Liste, nur Namen</label>
+        <label language="it_IT">Lista, solo nomi</label>
+        <label language="pt_BR">Lista, só nomes</label>
+        <label language="pt_PT">Lista, só nomes</label>
+        <label language="nl_NL">Lijst, alleen namen</label>
+        <label language="sv_SE">Lista, bara namn</label>
+        <label language="pl_PL">Lista, tylko nazwy</label>
+        <label language="ro_RO">Listă, doar nume</label>
+        <label language="ca_ES">Llista, només noms</label>
+        <label language="hr_HR">Popis, samo nazivi</label>
+        <label language="bs_BA">Lista, samo nazivi</label>
+        <label language="sr_RS">Lista, samo nazivi</label>
+        <selectable>false</selectable>
+    </variant>
+    <transitions name="apex">
+        <label>Apex</label>
+        <selectable>true</selectable>
+        <systemToSystem>instant</systemToSystem>
+        <systemToGamelist>instant</systemToGamelist>
+        <gamelistToGamelist>instant</gamelistToGamelist>
+        <gamelistToSystem>instant</gamelistToSystem>
+        <startupToSystem>instant</startupToSystem>
+        <startupToGamelist>instant</startupToGamelist>
+    </transitions>
+</themeCapabilities>

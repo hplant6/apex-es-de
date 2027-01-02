@@ -1,0 +1,276 @@
+<theme>
+    <variables>
+        <factsY>0.62222</factsY>
+        <badgesY>0.65926</badgesY>
+        <rollOver>0.10926</rollOver>
+        <rollUnder>0.15926</rollUnder>
+        <rollUnderG>0.19074</rollUnderG>
+        <plateY>0.32500</plateY>
+        <plateH>0.32407</plateH>
+        <carNameY>0.29444</carNameY>
+        <carFactsY>0.47037</carFactsY>
+        <carBadgesY>0.51111</carBadgesY>
+        <covNameY>0.17593</covNameY>
+        <sysNameH>0.32500</sysNameH>
+        <rollY>0.06667</rollY>
+        <rollH>0.84537</rollH>
+        <rollN>13.0429</rollN>
+        <rollMid>-0.03122</rollMid>
+        <rollYG>0.06667</rollYG>
+        <rollHG>0.86667</rollHG>
+        <rollNG>14.1818</rollNG>
+        <rollMidG>-0.04274</rollMidG>
+        <sysNameW16x9>0.45625</sysNameW16x9>
+        <sysNameW16x10>0.45370</sysNameW16x10>
+        <sysNameW21x9>0.56875</sysNameW21x9>
+        <sysNameW4x3>0.47639</sysNameW4x3>
+        <sysNameW1x1>0.50185</sysNameW1x1>
+    </variables>
+    <fontSize name="small">
+        <variables>
+            <factsY>0.58472</factsY>
+            <badgesY>0.62176</badgesY>
+            <rollOver>0.07176</rollOver>
+            <rollUnder>0.12176</rollUnder>
+            <rollUnderG>0.15324</rollUnderG>
+            <plateY>0.36250</plateY>
+            <plateH>0.24907</plateH>
+            <carNameY>0.31319</carNameY>
+            <carFactsY>0.45162</carFactsY>
+            <carBadgesY>0.49236</carBadgesY>
+            <covNameY>0.18843</covNameY>
+            <sysNameH>0.22750</sysNameH>
+            <rollY>0.09742</rollY>
+            <rollH>0.78087</rollH>
+            <rollN>12.0477</rollN>
+            <rollMid>-0.03187</rollMid>
+            <rollYG>0.11542</rollYG>
+            <rollHG>0.77517</rollHG>
+            <rollNG>12.6845</rollNG>
+            <rollMidG>-0.05165</rollMidG>
+            <sysNameW16x9>0.31937</sysNameW16x9>
+            <sysNameW16x10>0.31759</sysNameW16x10>
+            <sysNameW21x9>0.39812</sysNameW21x9>
+            <sysNameW4x3>0.33347</sysNameW4x3>
+            <sysNameW1x1>0.35130</sysNameW1x1>
+            <name74>${name74S}</name74>
+            <name92>${name92S}</name92>
+            <name112>${name112S}</name112>
+            <nameRoom>${nameRoomS}</nameRoom>
+            <cov96>${cov96S}</cov96>
+            <cov128>${cov128S}</cov128>
+            <type112>${type112S}</type112>
+        </variables>
+    </fontSize>
+    <include>./lang.xml</include>
+    <view name="all">
+        <sound name="systembrowse">
+            <path>./sounds/systembrowse.wav</path>
+        </sound>
+        <sound name="quicksysselect">
+            <path>./sounds/quicksysselect.wav</path>
+        </sound>
+        <sound name="select">
+            <path>./sounds/select.wav</path>
+        </sound>
+        <sound name="back">
+            <path>./sounds/back.wav</path>
+        </sound>
+        <sound name="scroll">
+            <path>./sounds/scroll.wav</path>
+        </sound>
+        <sound name="favorite">
+            <path>./sounds/favorite.wav</path>
+        </sound>
+        <sound name="launch">
+            <path>./sounds/launch.wav</path>
+        </sound>
+    </view>
+    <variant name="names">
+        <aspectRatio name="16:9">
+            <include>./views/names-${fit}-16x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <include>./views/names-${fit}-16x10.xml</include>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <include>./views/names-${fit}-21x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./views/names-${fit}-4x3.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./views/names-${fit}-1x1.xml</include>
+        </aspectRatio>
+    </variant>
+    <variant name="covers">
+        <aspectRatio name="16:9">
+            <include>./views/covers-${fit}-16x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <include>./views/covers-${fit}-16x10.xml</include>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <include>./views/covers-${fit}-21x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./views/covers-${fit}-4x3.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./views/covers-${fit}-1x1.xml</include>
+        </aspectRatio>
+    </variant>
+    <variant name="boxes">
+        <aspectRatio name="16:9">
+            <include>./views/boxes-${fit}-16x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <include>./views/boxes-${fit}-16x10.xml</include>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <include>./views/boxes-${fit}-21x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./views/boxes-${fit}-4x3.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./views/boxes-${fit}-1x1.xml</include>
+        </aspectRatio>
+    </variant>
+    <variant name="car-covers">
+        <aspectRatio name="16:9">
+            <include>./views/car-covers-${fit}-16x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <include>./views/car-covers-${fit}-16x10.xml</include>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <include>./views/car-covers-${fit}-21x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./views/car-covers-${fit}-4x3.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./views/car-covers-${fit}-1x1.xml</include>
+        </aspectRatio>
+    </variant>
+    <variant name="car-boxes">
+        <aspectRatio name="16:9">
+            <include>./views/car-boxes-${fit}-16x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <include>./views/car-boxes-${fit}-16x10.xml</include>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <include>./views/car-boxes-${fit}-21x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./views/car-boxes-${fit}-4x3.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./views/car-boxes-${fit}-1x1.xml</include>
+        </aspectRatio>
+    </variant>
+    <variant name="names-stills">
+        <aspectRatio name="16:9">
+            <include>./views/names-stills-${fit}-16x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <include>./views/names-stills-${fit}-16x10.xml</include>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <include>./views/names-stills-${fit}-21x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./views/names-stills-${fit}-4x3.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./views/names-stills-${fit}-1x1.xml</include>
+        </aspectRatio>
+    </variant>
+    <variant name="covers-stills">
+        <aspectRatio name="16:9">
+            <include>./views/covers-stills-${fit}-16x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <include>./views/covers-stills-${fit}-16x10.xml</include>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <include>./views/covers-stills-${fit}-21x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./views/covers-stills-${fit}-4x3.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./views/covers-stills-${fit}-1x1.xml</include>
+        </aspectRatio>
+    </variant>
+    <variant name="boxes-stills">
+        <aspectRatio name="16:9">
+            <include>./views/boxes-stills-${fit}-16x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <include>./views/boxes-stills-${fit}-16x10.xml</include>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <include>./views/boxes-stills-${fit}-21x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./views/boxes-stills-${fit}-4x3.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./views/boxes-stills-${fit}-1x1.xml</include>
+        </aspectRatio>
+    </variant>
+    <variant name="car-covers-stills">
+        <aspectRatio name="16:9">
+            <include>./views/car-covers-stills-${fit}-16x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <include>./views/car-covers-stills-${fit}-16x10.xml</include>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <include>./views/car-covers-stills-${fit}-21x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./views/car-covers-stills-${fit}-4x3.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./views/car-covers-stills-${fit}-1x1.xml</include>
+        </aspectRatio>
+    </variant>
+    <variant name="car-boxes-stills">
+        <aspectRatio name="16:9">
+            <include>./views/car-boxes-stills-${fit}-16x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <include>./views/car-boxes-stills-${fit}-16x10.xml</include>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <include>./views/car-boxes-stills-${fit}-21x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./views/car-boxes-stills-${fit}-4x3.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./views/car-boxes-stills-${fit}-1x1.xml</include>
+        </aspectRatio>
+    </variant>
+    <variant name="bare">
+        <aspectRatio name="16:9">
+            <include>./views/bare-${fit}-16x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="16:10">
+            <include>./views/bare-${fit}-16x10.xml</include>
+        </aspectRatio>
+        <aspectRatio name="21:9">
+            <include>./views/bare-${fit}-21x9.xml</include>
+        </aspectRatio>
+        <aspectRatio name="4:3">
+            <include>./views/bare-${fit}-4x3.xml</include>
+        </aspectRatio>
+        <aspectRatio name="1:1">
+            <include>./views/bare-${fit}-1x1.xml</include>
+        </aspectRatio>
+    </variant>
+</theme>
